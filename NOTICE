@@ -1,0 +1,21 @@
+Space Profiles for Herdr
+Copyright 2026 apoStyLEE
+
+This repository includes files derived from other Apache-2.0 works:
+
+- Herdr (https://herdr.dev), licensed under the Apache License, Version 2.0.
+  mods/space-profiles-agents/main.js is a modified copy of Herdr's `agents` mod
+  (version 0.1.18). It lists only the shown profile's agents and adds a line for
+  other profiles' agents that need you.
+
+- Herdr Power Tools (https://github.com/stefanoginella/herdr-powertools),
+  Copyright 2026 Stefano Ginella, licensed under the Apache License, Version 2.0,
+  which itself modifies Herdr's `spaces` mod.
+  mods/space-profiles/ is a modified copy of its `spaces-sidebar` mod. main.js,
+  menu.js, naming.js and names.js are changed to add profiles; profiles.js is new.
+  alias.js, app-config.js, external-apps.js, model.js, open.js, stacks.js and the
+  .svg icons are unmodified copies apart from the mod's own name in shared keys.
+  tests/mod-view.mjs is an unmodified copy of its docs/tests/mod-view.mjs.
+
+mods/space-profiles-agents/model.js and profiles.js are copies of the files of
+the same name in mods/space-profiles (a mod imports only from its own folder).

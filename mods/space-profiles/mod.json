@@ -1,0 +1,46 @@
+{
+  "place": "none",
+  "title": "Space Profiles",
+  "cloned_from": {
+    "name": "spaces-sidebar",
+    "version": "0.1.18"
+  },
+  "palette": [
+    {
+      "title": "Next Profile",
+      "command": "space-profiles.next-profile",
+      "group": "Spaces",
+      "words": "profile switch work personal hobby"
+    },
+    {
+      "title": "Previous Profile",
+      "command": "space-profiles.prev-profile",
+      "group": "Spaces",
+      "words": "profile switch"
+    },
+    {
+      "title": "New Profile",
+      "command": "space-profiles.new-profile",
+      "group": "Spaces",
+      "words": "profile add"
+    },
+    {
+      "title": "New Folder",
+      "command": "space-profiles.new-folder",
+      "group": "Spaces",
+      "words": "folder group"
+    },
+    {
+      "title": "Fold All Folders",
+      "command": "space-profiles.fold-all",
+      "group": "Spaces",
+      "words": "collapse folders"
+    },
+    {
+      "title": "Unfold All Folders",
+      "command": "space-profiles.unfold-all",
+      "group": "Spaces",
+      "words": "expand folders"
+    }
+  ]
+}
